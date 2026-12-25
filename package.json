@@ -1,0 +1,46 @@
+{
+  "name": "connectly",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "init": "node setup.js",
+    "db": "prisma migrate deploy --schema backend/prisma/schema.prisma && prisma generate --schema backend/prisma/schema.prisma",
+    "dev": "concurrently -k \"node backend/server.js\" \"vite frontend\"",
+    "build": "vite build frontend",
+    "test": "vitest run backend/tests/social.test.js",
+    "browser": "node backend/tests/browser.js",
+    "live": "node backend/tests/live.js",
+    "index": "node backend/index.js",
+    "lint": "eslint backend frontend setup.js"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.2",
+    "bcryptjs": "^3",
+    "cookie-parser": "^1",
+    "dotenv": "^17",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8",
+    "helmet": "^8",
+    "lucide-react": "^0.562.0",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-router-dom": "^7",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "concurrently": "^9",
+    "eslint": "^9",
+    "eslint-plugin-react": "^7",
+    "globals": "^16",
+    "playwright": "^1.57",
+    "prettier": "^3",
+    "prisma": "6.19.2",
+    "supertest": "^7",
+    "vite": "^7",
+    "vitest": "^4"
+  },
+  "overrides": {
+    "effect": "3.22.6",
+    "deepmerge-ts": "8.0.3"
+  }
+}
