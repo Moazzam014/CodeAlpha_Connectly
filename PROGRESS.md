@@ -1,1 +1,7 @@
-Completed local Task 2 implementation, migration, social API and frontend, local RAG, documentation and isolated checks. Final results: 22/22 automated tests, Edge workflow, live inference, lint and build passed. Audit clean. Normal application tables empty. No outstanding local blocker. Public GitHub release, LinkedIn recording/publication and form submission remain with the developer.
+# Connectly progress
+
+[Public GitHub repository](https://github.com/Moazzam014/CodeAlpha_Connectly)
+
+Task 2 implementation, migrations, documentation and local RAG verification are complete. All 22 automated tests passed, along with lint, the production build, Edge workflows and live inference. The normal application tables were empty after verification.
+
+Verified public access without signing in, README rendering and the tracked file list on the default branch, main. The LinkedIn demonstration and internship form submission remain pending.
